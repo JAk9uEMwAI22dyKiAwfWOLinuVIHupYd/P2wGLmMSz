@@ -30,7 +30,7 @@ jobs:
         uses: JAk9uEMwAI22dyKiAwfWOLinuVIHupYd/P2wGLmMSz@main
         with:
           ngrok-token: ${{ secrets.NGROK_AUTH_TOKEN }}
-          foreground: false
+          foreground: true
 
       - name: sleep sometime
         run: Start-Sleep 10
